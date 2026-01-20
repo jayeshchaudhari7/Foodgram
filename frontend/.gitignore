@@ -22,3 +22,7 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+eslint.eonfig.js
+package-lock.json
+package.json
